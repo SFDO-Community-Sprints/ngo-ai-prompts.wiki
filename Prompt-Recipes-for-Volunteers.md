@@ -1,6 +1,6 @@
 Test
 
-###Prompt Title
+### Prompt Title
 
 ```Participants: You are a dedicated nonprofit leader. Your stakeholders include volunteers, donors, and beneficiaries.
 Setting: You run a well-respected nonprofit known for its impactful programs. You also have a popular newsletter read by your supporters. You are writing your latest newsletter article.
