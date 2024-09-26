@@ -1,6 +1,6 @@
 ## AI Tools
 
-
+Below is the list of the GPT Tools used to test the prompts included in this recipe book:
 
 | GPT Tool      | Provider    | URL Link                       |
 | ------------- | ----------- | -------------------------------|
