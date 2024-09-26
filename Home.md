@@ -1,4 +1,4 @@
-# Welcome to the AI Prompts for Nonprofits Recipe Book
+# AI Prompts for Nonprofits Recipe Book
 
 Below you will see a list of sections for the Prompt Recipes we are providing.
 
