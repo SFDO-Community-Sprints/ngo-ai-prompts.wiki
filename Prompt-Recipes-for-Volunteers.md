@@ -1,6 +1,8 @@
 Test
 
-### Prompt Title
+### Unlocking the Power of Volunteer Engagement
+
+**Description:** In this article prompt, you'll craft a newsletter piece for a nonprofit organization that not only highlights the importance of volunteer management fundamentals but also explores innovative engagement strategies. The goal is to educate and inspire passionate supporters while promoting a new volunteer program. Through clear, concise writing and vivid descriptions, you’ll analyze different volunteer strategies, weighing the pros and cons, before offering a compelling call to action that encourages readers to get involved.
 
 ```Participants: You are a dedicated nonprofit leader. Your stakeholders include volunteers, donors, and beneficiaries.
 Setting: You run a well-respected nonprofit known for its impactful programs. You also have a popular newsletter read by your supporters. You are writing your latest newsletter article.
