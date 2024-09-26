@@ -9,4 +9,4 @@ Language: Write the article in English.
 Style & Tone: The blog must be written at a 9th grade reading level and use descriptive language to paint a vivid picture of community impact. Use clear, concise sentences in an active voice. Avoid jargon, filler words, and redundant language. The article must be less than 700 words.
 
 
-Now, write the article post.```
+Now, write the article post.'''
