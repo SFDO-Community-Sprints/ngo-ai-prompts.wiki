@@ -2,9 +2,6 @@
 
 This recipe book contains prompt recipes specifically focused on Nonprofit organisations.
 
-![Elements of a Prompt (Provided by Salesforce)](https://drive.google.com/file/d/1LBqwY3j_V9HIM_-vpu_bqvBN_rhdgi6D/view?usp=drive_link)
-![Salesforce Wallpaper](https://wallpapers.com/images/hd/salesforce-jbuu8l33wa6ye1f3.jpg)
-
 ***
 ### Recipe Book Sections
 
