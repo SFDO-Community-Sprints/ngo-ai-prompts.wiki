@@ -1,5 +1,6 @@
 # AI Prompts for Nonprofits Recipe Book
 
+This recipe book contains prompt recipes specifically focused on Nonprofit organisations.
 
 ***
 ### Recipe Book Sections
