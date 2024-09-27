@@ -5,6 +5,7 @@ This recipe book contains prompt recipes specifically focused on Nonprofit organ
 ***
 ### Recipe Book Sections
 
+* [Prompt Recipes for Fundraising](https://github.com/SFDO-Community-Sprints/ngo-ai-prompts/wiki/03.-Prompt-Recipes-for-Fundraising)
 * [Prompt Recipes for Volunteers](https://github.com/SFDO-Community-Sprints/ngo-ai-prompts/wiki/04.-Prompt-Recipes-for-Volunteers)
 * [Additional Resources](https://github.com/SFDO-Community-Sprints/ngo-ai-prompts/wiki/100.-Additional-Resources)
 ***
