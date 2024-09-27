@@ -2,7 +2,7 @@
 
 
 ***
-### Recipe Book Sections.
+### Recipe Book Sections
 
 * [Prompt Recipes for Volunteers](https://github.com/SFDO-Community-Sprints/ngo-ai-prompts/wiki/04.-Prompt-Recipes-for-Volunteers)
 * [Additional Resources](https://github.com/SFDO-Community-Sprints/ngo-ai-prompts/wiki/100.-Additional-Resources)
