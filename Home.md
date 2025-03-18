@@ -26,4 +26,5 @@ This recipe book contains prompt recipes specifically focused on Nonprofit organ
 
 * Login: [juvepro3716-9dzv@force.com](mailto:juvepro3716-9dzv@force.com)
 * Password: Communitysprint2025#
-* [Salesforce Instance URL:](https://url.us.m.mimecastprotect.com/s/wgsDCER6D9tpqEOnIPs6U7ADZH?domain=self22.my.salesforce.com)
+* [Salesforce Instance URL](https://url.us.m.mimecastprotect.com/s/wgsDCER6D9tpqEOnIPs6U7ADZH?domain=self22.my.salesforce.com)
+* [Prompt Template Builder](https://self22.lightning.force.com/lightning/setup/EinsteinPromptStudio/0hffJ000000g0ZtQAI/edit?c__versionId=3vNfJ0000002p9hUAA)
